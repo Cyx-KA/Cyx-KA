@@ -7,6 +7,7 @@ I am a cancer researcher and software developer specializing in molecular oncolo
 ### 🔬 The Cyx-KA Suite (Proprietary Portfolio)
 I am the sole developer of the **Cyx-KA Suite**, an ongoing ecosystem of AI-assisted tools for computational drug discovery, bioinformatics, and HPC infrastructure. *Note: These repositories are currently closed-source/private to protect intellectual property, but architectural details and collaboration inquiries are welcome.*
 
+* 🧬 **Cyx-KA DOCK Pro:**  A biophysics engine for autonomous multi-target molecular docking, integrating fpocket for binding-site detection and AutoDock Vina for energy-based scoring, complemented by automated ADMET and ligand-protein interaction profiling.
 * 🧬 **Cyx-KA Platform:** An autonomous, multi-threaded drug-discovery engine that continuously generates, filters, and docks combinatorial molecules against protein targets using hybrid-forge chemistry and a real-time Random Forest AI Oracle. 
 * 💊 **Cyx-KA Auto Chemist:** A desktop GUI for rule-based medicinal chemistry derivatisation, multi-target molecular docking, and ADMET-toxicity profiling using RDKit and AutoDock Vina.
 * 🧪 **Cyx-KA Prediction Model:** A full-stack Streamlit platform combining ML-based target prediction, ADMET profiling, and AI expert reporting via Groq LLaMA 3.3 and Google Gemini.
